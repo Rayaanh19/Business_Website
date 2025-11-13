@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Apply — NovaWorks Careers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <a href="index.html" class="brand"><span class="brand-badge">★</span>NovaWorks</a>
+        <nav class="nav-menu nav-links">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="about.html">About</a>
+          <a href="blog.html">Blog</a>
+          <a href="careers.html">Careers</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-cta">
+          <a class="btn btn-ghost" href="pricing.html">Pricing</a>
+          <a class="btn btn-primary" href="contact.html">Get started</a>
+        </div>
+        <label class="nav-mobile">
+          <input class="nav-toggle" type="checkbox">
+          <span class="btn btn-outline">Menu</span>
+          <div class="drawer nav-links">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="about.html">About</a>
+            <a href="blog.html">Blog</a>
+            <a href="careers.html">Careers</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </label>
+      </div>
+    </header>
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="section-title">
+            <h2 id="apply-title">Apply to <span id="apply-role">Role</span></h2>
+            <span class="small muted">Tell us about yourself</span>
+          </div>
+          <div class="grid grid-2">
+            <div class="card">
+              <form id="apply-form" class="form" enctype="multipart/form-data" novalidate>
+                <input type="hidden" name="role" id="apply-role-input" value="">
+                <div class="grid grid-2">
+                  <input class="input" type="text" name="name" placeholder="Full name" required>
+                  <input class="input" type="email" name="email" placeholder="Email" required>
+                </div>
+                <div class="grid grid-2">
+                  <input class="input" type="text" name="experience" placeholder="Years of experience" required>
+                  <input class="input" type="text" name="location" placeholder="Location (city, country)">
+                </div>
+                <input class="input" type="text" name="linkedin" placeholder="LinkedIn or portfolio URL">
+                <label class="small" for="resume">Resume (PDF)</label>
+                <input class="input" type="file" id="resume" name="resume" accept="application/pdf" required>
+                <textarea class="input" name="message" rows="6" placeholder="Cover letter (optional)"></textarea>
+                <div>
+                  <button class="btn btn-primary" type="submit">Submit application</button>
+                  <a class="btn btn-outline" href="careers.html">Back to Careers</a>
+                </div>
+                <div class="small muted">This is a demo submission; data is not stored server-side.</div>
+              </form>
+              <div id="apply-success" class="card-ghost" style="display:none; padding: 0;">
+                <div class="card" style="margin-top: var(--space-5);">
+                  <h3>Thank you!</h3>
+                  <p class="muted">Your application has been received. We'll get back to you soon.</p>
+                  <div>
+                    <a class="btn btn-primary" href="careers.html">View more roles</a>
+                    <a class="btn btn-outline" href="index.html">Return home</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <h3>Tips</h3>
+              <ul class="stack">
+                <li class="muted">Keep your resume to one or two pages.</li>
+                <li class="muted">Share links to work samples or code.</li>
+                <li class="muted">Tell us why you're excited about the role.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="span-2"><a href="index.html" class="brand"><span class="brand-badge">★</span>NovaWorks</a>
+          <p class="small muted">Modern product and brand partner. We help founders and enterprises launch, grow, and scale.</p>
+        </div>
+        <div>
+          <div class="small muted">Company</div>
+          <div class="stack">
+            <a href="about.html">About</a>
+            <a href="blog.html">Blog</a>
+            <a href="careers.html">Careers</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <div class="small muted">Services</div>
+          <div class="stack">
+            <a href="services.html">Design</a>
+            <a href="services.html">Development</a>
+            <a href="services.html">Growth</a>
+          </div>
+        </div>
+        <div>
+          <div class="small muted">Legal</div>
+          <div class="stack">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>
